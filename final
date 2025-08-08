@@ -1,0 +1,4 @@
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'u846639477_vishva_billing');
+define('DB_USER', 'u846639477_vishva_db');
+define('DB_PASS', 'U?hWE2X@D1');

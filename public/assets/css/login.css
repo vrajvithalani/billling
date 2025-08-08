@@ -1,0 +1,201 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Main container */
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+/* Login card */
+.login-card {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 32px 24px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Brand section */
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.brand svg {
+    color: #3b82f6;
+    margin-bottom: 12px;
+}
+
+.brand h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #253858;
+    margin: 2px 0 4px 0;
+    line-height: 1.2;
+}
+
+.brand p {
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+/* Form styles */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background-color: #ffffff;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.login-form input::placeholder {
+    color: #9ca3af;
+}
+
+/* Button styles */
+.btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+    background: #2563eb;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Message styles */
+.msg {
+    margin-bottom: 14px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.msg.err {
+    background: #fef3f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.msg.ok {
+    background: #d1fae5;
+    color: #059669;
+    border: 1px solid #a7f3d0;
+}
+
+/* Utility classes */
+.hidden {
+    display: none !important;
+}
+
+/* Dashboard specific styles */
+.dashboard-content {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.dashboard-content h2 {
+    color: #253858;
+    margin-bottom: 10px;
+}
+
+.dashboard-content p {
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+.dashboard-content a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.dashboard-content a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .login-container {
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    .login-card {
+        padding: 24px 20px;
+        border-radius: 8px;
+    }
+
+    .brand h1 {
+        font-size: 1.6rem;
+    }
+
+    .login-form input {
+        padding: 12px;
+    }
+
+    .btn {
+        padding: 14px;
+    }
+}
+
+/* Focus visible for accessibility */
+.btn:focus-visible,
+.login-form input:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
